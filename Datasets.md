@@ -19,3 +19,7 @@ The following items are part of our list of tools:
 - [Dataset Manager](https://github.com/MIMBCD-UI/dataset-manager)
 
 - [Dataset Counters](https://github.com/MIMBCD-UI/dataset-counters)
+
+- [Clinical Covariates Manager](https://github.com/mida-project/clinical-covariates-manager)
+
+- [Clinical Covariates Filler](https://github.com/mida-project/clinical-covariates-filler)
