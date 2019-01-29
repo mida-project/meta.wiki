@@ -1,1 +1,1 @@
-Hello!
+Copyright © [IST](https://tecnico.ulisboa.pt/) 2018. The [BreastScreening](https://breastscreening.github.io/) project is part of both [MIDA](https://mida-project.github.io/) and [MIMBCD-UI](https://mimbcd-ui.github.io/) projects. Please follow our work! Proudly Powered by [oppr](https://oppr.io/) and Developed by [opprDev](https://dev.oppr.io/) Team.
