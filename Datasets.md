@@ -10,6 +10,8 @@ The following items are part of our list of non-curated datasets:
 
 - [Non-Curated Breast Cancer Patients Metadata Dataset](https://github.com/mida-project/dataset-patients-metadata)
 
+- [Non-Curated Breast Cancer Multi-Classifier Covariates Dataset](https://github.com/mida-project/dataset-mc)
+
 # List of Tools
 
 The following items are part of our list of tools:
