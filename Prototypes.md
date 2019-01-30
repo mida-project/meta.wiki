@@ -4,6 +4,12 @@ The presented [Prototypes Wiki](https://github.com/mida-project/meta/wiki/Protot
 
 The following items are part of our list of [High-Fidelity](https://www.usability.gov/what-and-why/glossary/high-fidelity-prototype.html) prototypes:
 
+- [Breast Screening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant)
+
+- [Assistive Heatmaps Prototype](https://github.com/mida-project/prototype-heatmap)
+
+- [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
+
 - [MIMBCD-UI Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening)
 
 - [Breast Screening Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
