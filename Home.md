@@ -1,1 +1,7 @@
-Welcome to the meta wiki!
+# Index
+
+- [Datasets](https://github.com/mida-project/meta/wiki/Datasets)
+
+- [FAQ](https://github.com/mida-project/meta/wiki/FAQ)
+
+- [Prototypes](https://github.com/mida-project/meta/wiki/Prototypes)
