@@ -1,6 +1,10 @@
 <img src="http://www.rsdmo.org/chesterfield/pto/PublishingImages/faq.png" width="100%" />
 
-## Medical Images
+## Medical Imaging
+
+<img src="https://www.sanger.ac.uk/sites/default/files/Home_breast_cancer_1.png" width="100%">
+
+[Medical Imaging](https://en.wikipedia.org/wiki/Medical_imaging) refers to several different technologies that are used to view the human body in order to diagnose, monitor, or treat medical conditions. The number of applications of these technologies for detecting disease in various organs continues to expand, including breast tumors and assessing the effects of disruption agents on cancer tumors.
 
 ### What format did we choose for this project?
 
