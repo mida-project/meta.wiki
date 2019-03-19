@@ -2,6 +2,14 @@
 
 Our FAQs are that nifty sections of our projects where we will find answers to recurring the project questions. For our [BreastScreening](https://github.com/BreastScreening) ([FAQ](https://github.com/BreastScreening/meta/wiki/FAQ)), [MIDA](https://github.com/mida-project) ([FAQ](https://github.com/mida-project/meta/wiki/FAQ)) and [MIMBCD-UI](https://github.com/MIMBCD-UI) ([FAQ](https://github.com/MIMBCD-UI/meta/wiki/FAQ)) projects, they guide us to perform common actions, such as typical configurations or fixing some issues. Please, follow the respective FAQ for each project, as it may have different Questions/Answers.
 
+# Index
+
+- [Datasets](https://github.com/mida-project/meta/wiki/Datasets)
+
+- [FAQ](https://github.com/mida-project/meta/wiki/FAQ)
+
+- [Prototypes](https://github.com/mida-project/meta/wiki/Prototypes)
+
 ## Medical Imaging
 
 <img src="https://www.sanger.ac.uk/sites/default/files/Home_breast_cancer_1.png" width="100%">
