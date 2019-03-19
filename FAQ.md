@@ -62,7 +62,7 @@ curl http://breastscreening.isr.tecnico.ulisboa.pt:8042/instances/84c8a18c-f915c
 
 <img src="https://cdn-images-1.medium.com/max/882/1*VROTOsuunhXdUv1Kla7_yA.png" width="100%" />
 
-Our *datasets* are a collection of data regarding several breast information acquired from patients of [Hospital Fernando Fonseca (HFF)](http://hff.min-saude.pt/). By working next to the [Medical Imaging Department](https://repositorio.hff.min-saude.pt/handle/10400.10/4) of [HFF](http://hff.min-saude.pt/) we achieve a highly complete and important [list of Datasets](https://github.com/BreastScreening/meta/wiki/Datasets), which we can work now supporting our [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning) algorithms, a well-known topic related to [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence).
+Our *datasets* are a collection of data regarding several breast information acquired from patients of the [Hospital Fernando Fonseca (HFF)](http://hff.min-saude.pt/), a [Portuguese](https://www.portugal.gov.pt) ([EU](http://europa.eu/)) health institution. By working next to the [Medical Imaging Department](https://repositorio.hff.min-saude.pt/handle/10400.10/4) of [HFF](http://hff.min-saude.pt/) we achieve a highly complete and important [list of Datasets](https://github.com/BreastScreening/meta/wiki/Datasets), which we can work now supporting our [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning) algorithms, a well-known topic related to [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence).
 
 ### Where to start knowing about how to manipulate the project's *datasets*?
 
