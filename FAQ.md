@@ -8,7 +8,7 @@
 
 ### What format did we choose for this project?
 
-For all [BreastScreening](https://github.com/BreastScreening), [MIDA](https://github.com/mida-project) and [MIMBCD-UI](https://github.com/MIMBCD-UI) projects, we choose the `.dcm` extension format for our medical images. The extension means that we are using the [DICOM]() format that is a slightly unique format as it does not only store the image pixel data (as a special attributes) but also datasets, which are made up of attributes. These datasets contain critical information that must be kept within the file to ensure they are never separated from each other.
+For all [BreastScreening](https://github.com/BreastScreening), [MIDA](https://github.com/mida-project) and [MIMBCD-UI](https://github.com/MIMBCD-UI) projects, we choose the `.dcm` extension format for our medical images. The extension means that we are using the [DICOM](https://www.dicomlibrary.com/dicom/) format that is a slightly unique format as it does not only store the image pixel data (as a special attributes) but also [Datasets](https://github.com/BreastScreening/meta/wiki/Datasets), which are made up of attributes. These [Datasets](https://github.com/BreastScreening/meta/wiki/Datasets) contain critical information that must be kept within the file to ensure they are never separated from each other.
 
 ### What does DICOM means?
 
