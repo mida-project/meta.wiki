@@ -57,3 +57,9 @@ Follow this example of our own project:
 ```Bash
 curl http://breastscreening.isr.tecnico.ulisboa.pt:8042/instances/84c8a18c-f915cb76-25281dec-844c3480-c5a75279/file > Instance.dcm
 ```
+
+## Datasets
+
+### How to read the project's *datasets*?
+
+We have two sources of information that are important to start understanding how *query* our datasets' information. Start from the [Technical Wiki](https://github.com/BreastScreening/dataset-mamo-patients/wiki/Technical) of the [`dataset-mamo-patients`](https://github.com/BreastScreening/dataset-mamo-patients) repository and then jump to the other [Technical Wiki](https://github.com/BreastScreening/finders-datasets/wiki/Technical) of the [`finders-datasets`](https://github.com/BreastScreening/finders-datasets) repository. That might help you with this.
