@@ -23,3 +23,11 @@ git clone git@github.com:BreastScreening/dataset-dicom-images.git
 ```
 cd dataset-dicom-images/
 ```
+
+#### How to download via [Orthanc Book]()?
+
+Follow this example of our own project:
+
+```Bash
+curl http://breastscreening.isr.tecnico.ulisboa.pt:8042/instances/84c8a18c-f915cb76-25281dec-844c3480-c5a75279/file > Instance.dcm
+```
