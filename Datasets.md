@@ -1,5 +1,13 @@
 The presented [Datasets Wiki](https://github.com/mida-project/meta/wiki/Datasets) serves the purpose of listing several datasets and tools of the [MIDA](https://github.com/mida-project) project. However, another asset to this one is the [Datasets Wiki](https://github.com/MIMBCD-UI/meta/wiki/Datasets) of the [MIMBCD-UI](https://github.com/MIMBCD-UI) project. From here, we provide a less complete, yet important, source of information.
 
+# Index
+
+- [Datasets](https://github.com/mida-project/meta/wiki/Datasets)
+
+- [FAQ](https://github.com/mida-project/meta/wiki/FAQ)
+
+- [Prototypes](https://github.com/mida-project/meta/wiki/Prototypes)
+
 # List of Non-Curated Datasets
 
 The following items are part of our list of non-curated datasets:
