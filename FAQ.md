@@ -1,3 +1,5 @@
+<img src="http://www.rsdmo.org/chesterfield/pto/PublishingImages/faq.png" width="100%" />
+
 ## Medical Images
 
 ### How to get the project's medical images?
