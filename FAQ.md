@@ -2,6 +2,14 @@
 
 ## Medical Images
 
+### What format did we choose for this project?
+
+For all [BreastScreening](https://github.com/BreastScreening), [MIDA](https://github.com/mida-project) and [MIMBCD-UI](https://github.com/MIMBCD-UI) projects, we choose the `.dcm` extension format for our medical images. The extension means that we are using the [DICOM]() format that is a slightly unique format as it does not only store the image pixel data (as a special attributes) but also datasets, which are made up of attributes. These datasets contain critical information that must be kept within the file to ensure they are never separated from each other.
+
+### What does DICOM means?
+
+[DICOM](https://www.dicomlibrary.com/dicom/) stands for [Digital Imaging and Communications in Medicine](https://www.dicomlibrary.com/dicom/) and is a worldwide standard that defines how to store, exchange and transmit medical images. For instance, image devices including: (i) X-Rays, *e.g.*, MammoGraphy (MG); (ii) UltraSound (US); and (iii) Magnetic Ressonance Imaging (MRI); utilize this standard and are the [three modalities](https://fenix.tecnico.ulisboa.pt/downloadFile/1407770020546298/franciscocalisto.pdf) used by these projects. The standard (originally named [ACR/NEMA 300](http://dicom.nema.org/medical/dicom/2017e/output/chtml/part01/sect_1.3.html)) were created to serve the purpose of medical practitioners that wanted to decode images in order to dose-plan for radiation therapy. The standard was not perfect from the get go.
+
 ### How to get the project's medical images?
 
 > Digital Imaging and Communications in Medicine (DICOM) is a standard for handling, storing, printing, and transmitting information in medical imaging.
