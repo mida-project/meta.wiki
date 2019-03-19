@@ -62,6 +62,6 @@ curl http://breastscreening.isr.tecnico.ulisboa.pt:8042/instances/84c8a18c-f915c
 
 <img src="https://cdn-images-1.medium.com/max/882/1*VROTOsuunhXdUv1Kla7_yA.png" width="100%" />
 
-### How to read the project's *datasets*?
+### Where to start knowing about how to manipulate the project's *datasets*?
 
 We have two sources of information that are important to start understanding how *query* our datasets' information. Start from the [Technical Wiki](https://github.com/BreastScreening/dataset-mamo-patients/wiki/Technical) of the [`dataset-mamo-patients`](https://github.com/BreastScreening/dataset-mamo-patients) repository and then jump to the other [Technical Wiki](https://github.com/BreastScreening/finders-datasets/wiki/Technical) of the [`finders-datasets`](https://github.com/BreastScreening/finders-datasets) repository. That might help you with this.
