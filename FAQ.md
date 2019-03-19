@@ -15,7 +15,7 @@ We have two ways to download, or access, our available medical images:
 1.1. Clone the project repository:
 
 ```
-git clone git@github.com:mida-project/dataset-dicom-images.git
+git clone git@github.com:BreastScreening/dataset-dicom-images.git
 ```
 
 1.2. Go inside the project folder:
