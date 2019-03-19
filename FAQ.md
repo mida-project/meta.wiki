@@ -10,9 +10,11 @@ For all [BreastScreening](https://github.com/BreastScreening), [MIDA](https://gi
 
 [DICOM](https://www.dicomlibrary.com/dicom/) stands for [Digital Imaging and Communications in Medicine](https://www.dicomlibrary.com/dicom/) and is a worldwide standard that defines how to store, exchange and transmit medical images. For instance, image devices including: (i) [X-Rays](https://en.wikipedia.org/wiki/X-ray), *e.g.*, [MammoGraphy (MG)](https://en.wikipedia.org/wiki/Mammography); (ii) [UltraSound (US)](https://en.wikipedia.org/wiki/Ultrasound); and (iii) [Magnetic Resonance Imaging (MRI)](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging); utilize this standard and are the [three modalities](https://fenix.tecnico.ulisboa.pt/downloadFile/1407770020546298/franciscocalisto.pdf) used by these projects. The standard (originally named [ACR/NEMA 300](http://dicom.nema.org/medical/dicom/2017e/output/chtml/part01/sect_1.3.html)) was created to serve the purpose of medical practitioners that wanted to decode images in order to dose-plan for radiation therapy. The standard was not perfect from the get-go.
 
-### How to get the project's medical images?
+> Digital Imaging and Communications in Medicine (DICOM) is a standard for handling, storing, printing, and transmitting information in medical imaging. It includes a file format definition and a network communications protocol. The communication protocol is an application protocol that uses [TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)/[IP](https://en.wikipedia.org/wiki/IP_address) to communicate between systems.
 
-> Digital Imaging and Communications in Medicine (DICOM) is a standard for handling, storing, printing, and transmitting information in medical imaging.
+*Hu, Zhanli, Hairong Zheng, and Jianbao Gui. "A novel interactive image processing approach for DICOM medical image data." 2009 2nd International Conference on Biomedical Engineering and Informatics. IEEE, 2009.*
+
+### How to get the project's medical images?
 
 We have two ways to download, or access, our available medical images:
 
