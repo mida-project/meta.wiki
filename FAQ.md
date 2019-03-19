@@ -24,7 +24,7 @@ git clone git@github.com:BreastScreening/dataset-dicom-images.git
 cd dataset-dicom-images/
 ```
 
-#### How to download via [Orthanc Book]()?
+#### How to download via [Orthanc Book](http://book.orthanc-server.com/users/rest.html#downloading-images) solution?
 
 Follow this example of our own project:
 
